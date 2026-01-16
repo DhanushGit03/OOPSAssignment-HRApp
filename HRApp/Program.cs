@@ -1,8 +1,12 @@
 ﻿using HRLib;
+using System.Threading.Channels;
 namespace HRApp
 {
     internal class Program
     {
+        #region Git Demo
+        //Comment section
+        #endregion
         static void Main(string[] args)
         {
             try

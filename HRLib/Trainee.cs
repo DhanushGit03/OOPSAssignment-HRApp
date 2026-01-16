@@ -4,6 +4,7 @@ using System.Text;
 
 namespace HRLib
 {
+    //Trainee class derived from Employee class
     public class Trainee : Employee
     {
         private int noOfDays;

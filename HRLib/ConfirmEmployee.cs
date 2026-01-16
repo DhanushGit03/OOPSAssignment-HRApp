@@ -4,6 +4,7 @@ using System.Text;
 
 namespace HRLib
 {
+    //ConfirmEmployee class derived from Employee class
     public class ConfirmEmployee : Employee
     {
         public sealed override double CalculateSalary()
